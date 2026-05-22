@@ -1,0 +1,6 @@
+{
+  "name": "QuickFlow",
+  "description": "An elegant shortcuts and automation application inspired by iOS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
